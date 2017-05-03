@@ -21,8 +21,8 @@ Service result is a structural pattern for RESTful Web Services. This pattern pr
 | element		| explanation 																							|
 | ------------- | ----------------------------------------------------------------------------------------------------- | 
 | status		| can be successful or failed and is the logical answer to the question: Did you got what you asked for?	|
-| type			| fully qualified name																					|
+| type			| fully qualified name of the model																					|
 | content		| your plain serialized information																		|
 | hash			| hash of the content																					|
 | destination	| information about the transmitter																		|
-| metadata		| key-value pairs for additional data																	|
+| metadata		| key-value pairs for additional related data																	|
